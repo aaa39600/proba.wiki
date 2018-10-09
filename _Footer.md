@@ -1,1 +1,0 @@
-jegyzetek_01
